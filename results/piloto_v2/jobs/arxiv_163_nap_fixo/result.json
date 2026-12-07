@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 163,
+  "condition": "nap_fixo",
+  "theta": 0.6,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 105,
+    "edges": 142,
+    "lcc": 38,
+    "components": 36,
+    "isolated": 29,
+    "chi_numerator": 833
+  },
+  "prompt_sha256": "5274125fba7177b4d5075fa9a2441b5661cfb867a27d5eeb228a53f97a67f4ff",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-ahs6bu3dv4iia615s32fge",
+    "object": "chat.completion",
+    "created": 1796224686,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [2, 12, 19, 20, 25, 37, 54]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6580,
+      "completion_tokens": 26,
+      "total_tokens": 6606,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 6580,
+  "completion_tokens": 26,
+  "total_tokens": 6606,
+  "selected_ids": [
+    2,
+    12,
+    19,
+    20,
+    25,
+    37,
+    54
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    1,
+    11,
+    18,
+    19,
+    24,
+    36,
+    53
+  ],
+  "summary": "the superior photometric performances of hst have allowed the resolution of individual stars to unprecedented ( and still unequalled ) levels of faintness , distance and crowding . such an outstanding resolving power has triggered a large number of hst programs aimed at the derivation of the sfh of galaxies in the local universe , involving many people on both sides of the atlantic ocean . height=491 ]    the whole business of deriving the sfh of nearby galaxies from the colour - magnitude diagrams ( cmds ) of their resolved stars started in europe , when the synthetic cmd method was developped several years ago @xcite . the tight dependence of the cmd morphology on the sfh is the cornerstone of the synthetic cmd method , which consists in comparing the observational cmd of a galactic region with synthetic cmds created via montecarlo extractions on stellar evolution tracks or isochrones for a variety of sfhs , imfs and age - metallicity relations ( see e.g. @xcite for a detailed description of different procedures ) .    the method does not provide unique solutions , but significantly reduces the possible sfh scenarios . since its first applications to photometric data from ground - based , moderate size telescopes , the synthetic cmd method demonstrated its power , showing that even in tiny galaxies such as local group dwarf irregulars ( dirrs ) the sfh varies from one region to the other and that their star formation regime is rather continuous , with long episodes of moderate activity , separated by short quiescent intervals ( the so - called gasping regime , @xcite ) . the high spatial resolution of the hst cameras also allows us to spatially resolve the sfh in the closest galaxies . we have been able to divide the galaxy in roughly concentric regions , all sufficiently populated by resolved stars , and derive the sf history of each region . the main results from all the studies performed on the sf histories of dwarf galaxies are : 1 ) no evidence of long interruptions in the sf activity has been found , except in early - type galaxies ; 2 ) no galaxy currently experiencing its first sf activity has been found yet ; 3 ) strong bursts do nt seem to be frequent ; 4 ) the sf regime seems to be a gasping rather than a bursting one in all late - type dwarfs , both in the local group and outside it ; 5 ) no significant difference has been found in the sfh and in the stellar populations of bcds and dirrs , except that the former always have a recent sf burst .",
+  "seconds": 6.315048419870436
+}

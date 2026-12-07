@@ -1,0 +1,76 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 35,
+  "condition": "nap_antes",
+  "theta": 0.732,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 247,
+    "edges": 120,
+    "lcc": 58,
+    "components": 162,
+    "isolated": 146,
+    "chi_numerator": 301
+  },
+  "prompt_sha256": "bb61b5c4d56839cf62ef4c2b5a40b54f4cd92a8d79944cabc9f992f345ae8bbb",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-mz6hv0zfv4tkab2k3afcss",
+    "object": "chat.completion",
+    "created": 1796225006,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [11, 13, 17, 74, 101, 140, 166, 197, 232]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12038,
+      "completion_tokens": 32,
+      "total_tokens": 12070,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 12038,
+  "completion_tokens": 32,
+  "total_tokens": 12070,
+  "selected_ids": [
+    11,
+    13,
+    17,
+    74,
+    101,
+    140,
+    166,
+    197,
+    232
+  ],
+  "n_selected": 9,
+  "original_node_ids": [
+    10,
+    12,
+    16,
+    73,
+    100,
+    139,
+    165,
+    196,
+    231
+  ],
+  "summary": "only proton - proton ( pp ) knockout has been considered , which is conceptually simpler than proton - neutron ( pn ) knockout due to the suppression of mec contributions . however , pn - knockout is of specific interest for the study of tensor correlations ( tc ) , which are due to the strong tensor component of the pion - exchange contribution to the nn - interaction .    in the present paper , the final aim  in the long term run  is to develop an approach which is as comprehensive as practically possible , so that hopefully important conclusions about the structure of correlations can be drawn by comparison with experiment . numerical results for the exclusive @xmath0o(e , e@xmath1pn)@xmath2n and @xmath0o(@xmath3,pn)@xmath2n reactions in different kinematics are presented in sect . in this section , numerical results are presented for the cross sections of the @xmath0o(e , e@xmath1pn)@xmath2n and @xmath0o(@xmath3,pn)@xmath2n reactions to discrete low - lying states in the residual nucleus . the calculations have been performed with the orthogonalized approach for the @xmath0o(e , e@xmath1pn)@xmath2n reaction to the @xmath4 state in the super - parallel kinematics and with the sf - b overlap function . the calculations are performed with the orthogonalized approach for the reaction @xmath0o(e , e@xmath1pn)@xmath2n to the @xmath4 state in the super - parallel kinematics . since nn - fsi is sensitive to the various ingredients of the calculations , it can be interesting , also in view of the comparison with the ( e , e@xmath1pn ) data of @xcite , to investigate its effects in the present orthogonalized approach .    the contribution of nn - fsi to the cross section of the reaction @xmath0o(e , e@xmath1pn)@xmath2n to the @xmath4 and @xmath47 excited states of @xmath2n in the super - parallel kinematics the effect of nn - fsi on the cross section of the reaction @xmath0o(@xmath3,pn)@xmath2n to the @xmath4 state in the super - parallel kinematics is shown in fig . the difference due to the regularized and unregularized parametrizations on the final cross section depends on the role played by the @xmath5-current . in the super - parallel kinematics for the ( e , e@xmath1pn ) reaction ,",
+  "seconds": 12.099015814019367
+}

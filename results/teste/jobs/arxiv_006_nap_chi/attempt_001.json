@@ -1,0 +1,53 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 6,
+  "condition": "nap_chi",
+  "theta": 0.593,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 141,
+    "edges": 167,
+    "lcc": 56,
+    "components": 61,
+    "isolated": 52,
+    "chi_numerator": 245
+  },
+  "prompt_sha256": "1c1633f424b9e1e23de855a2a4dc07395db2bd862694eda2085b97188a81b92c",
+  "status": "error",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-20xf1ofjk4vuiis10tuffm",
+    "object": "chat.completion",
+    "created": 1796222979,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"name\": \"select_key_sentences\", \"parameters\": {\"text\": \"Sentence 1: \\u201calthough the lambda cold dark matter paradigm is consistent with many observable phenomena , discrepancies arise at small scales .\\u201d Neighbors: None Sentence 2: \\u201cone of the most prominent issues is that it predicts many more dark - matter halos than are actually seen as dwarf galaxies ( e.g. , moore et al .\\u201d Neighbors: None",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7736,
+      "completion_tokens": 100,
+      "total_tokens": 7836,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "length",
+  "prompt_tokens": 7736,
+  "completion_tokens": 100,
+  "total_tokens": 7836,
+  "error": "Incomplete or unsupported finish_reason: length",
+  "seconds": 7.97190363984555
+}

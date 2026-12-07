@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 173,
+  "condition": "nap_depois",
+  "theta": 0.529,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 77,
+    "edges": 259,
+    "lcc": 44,
+    "components": 9,
+    "isolated": 2,
+    "chi_numerator": 343
+  },
+  "prompt_sha256": "db5f8732bf390e3baf56ca4acb0683a5ec0d4e79c9edf764bc44912bb3d4055f",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-vsyuwcqgcvrzxs1rvy2x7j",
+    "object": "chat.completion",
+    "created": 1796225418,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 6, 7, 10, 58, 72]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4774,
+      "completion_tokens": 26,
+      "total_tokens": 4800,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 4774,
+  "completion_tokens": 26,
+  "total_tokens": 4800,
+  "selected_ids": [
+    1,
+    2,
+    6,
+    7,
+    10,
+    58,
+    72
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    5,
+    6,
+    9,
+    57,
+    71
+  ],
+  "summary": "huntington 's disease ( hd ) is an autosomal dominant , progressive neurodegenerative disorder characterized by chorea , subcortical dementia and psychiatric symptoms . the causal hd gene has been identified as it15 , which has cag repeats in the open reading frame ( orf , in exon 1 ) just following the 5end of the gene . one of the treatment options is the use of drugs with neuroprotective potential , like lithium . lithium has demonstrated diverse molecular effects reversing well - described pathophysiological changes such as increased oxidative stress , apoptosis , inflammation , environmental stress , glial dysfunction , neurotrophic factor deficiency , excitotoxicity as well as mitochondrial and endoplasmic reticulum disruption . we report three patients with huntington 's disease , who showed good response to treatment with low dose lithium . huntington 's disease ( hd ) is an autosomal dominant progressive neurodegenerative disorder caused by an expanded polyglutamine ( poly q ) tract within huntingtin protein and is characterized by neuronal loss mainly in the striatum and the cortex . in this report , we have described the use of lithium to prevent the progression of the huntington 's disease .",
+  "seconds": 4.971507681068033
+}

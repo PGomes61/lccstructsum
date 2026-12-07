@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 108,
+  "condition": "nap_antes",
+  "theta": 0.591,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 62,
+    "edges": 48,
+    "lcc": 28,
+    "components": 26,
+    "isolated": 21,
+    "chi_numerator": 74
+  },
+  "prompt_sha256": "7fcfc644cc3566978dff582dd859b63d9491613d4af22b5ba3e09d4f144d6e43",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-n0dbuckd7eqxcm28v2zr98",
+    "object": "chat.completion",
+    "created": 1796225363,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 4, 6, 27, 33]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3589,
+      "completion_tokens": 26,
+      "total_tokens": 3615,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 3589,
+  "completion_tokens": 26,
+  "total_tokens": 3615,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    27,
+    33
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    26,
+    32
+  ],
+  "summary": "atherosclerotic stenoses of the coeliac , superior mesenteric and inferior mesenteric arteries are common . in a retrospective review of 980 angiographic studies by thomas et al . however , extensive collateral vessels often form between the territories of these major arteries , such that compensatory blood supply is achieved in the setting of single vessel stenosis . most cases of symptomatic chronic mesenteric ischaemia therefore occur in the setting of 2 or 3 mesenteric arteries being affected . mesenteric blood flow normally increases from 25% of total cardiac output to 35% or more after a meal , but in the absence of sufficient perfusion , ischaemia ensues with anaerobic glycolysis and lactate production by intestinal enterocytes . this initiates a local inflammatory response that in turn leads to the classic symptoms of post - prandial pain and nausea with subsequent anorexia , avoidance of meals and weight loss . mesenteric vessel ultrasound demonstrated > 70% stenoses in the coeliac and superior mesenteric ( fig . his diagnosis was revised to one of chronic mesenteric ischaemia due to two - vessel atherosclerosis , with his left leg pain also being due to arterial insufficiency .",
+  "seconds": 3.925917486893013
+}

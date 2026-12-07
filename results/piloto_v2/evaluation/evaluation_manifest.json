@@ -1,0 +1,16 @@
+{
+  "rouge": "rouge-score F1, stemming enabled",
+  "scales": "quality metrics 0–1, not multiplied by 100",
+  "expected_jobs": 100,
+  "valid_jobs": 99,
+  "missing_or_failed": [
+    [
+      "arxiv",
+      28,
+      "nap_antes"
+    ]
+  ],
+  "device": "cpu",
+  "bert_score": null,
+  "summac": null
+}

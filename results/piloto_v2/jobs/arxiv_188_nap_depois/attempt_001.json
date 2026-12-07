@@ -1,0 +1,20 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 188,
+  "condition": "nap_depois",
+  "theta": 0.657,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 157,
+    "edges": 138,
+    "lcc": 41,
+    "components": 75,
+    "isolated": 62,
+    "chi_numerator": 866
+  },
+  "prompt_sha256": "2c5250d713ecd03d41af9e8611fdee0b906ffcbfa8593a85e38cdbeefee4ba65",
+  "status": "error",
+  "attempt": 1,
+  "error": "HTTP 400: {\"error\":\"Engine protocol predict request returned 400: {\\\"error\\\":{\\\"code\\\":400,\\\"message\\\":\\\"request (8259 tokens) exceeds the available context size (8192 tokens), try increasing it\\\",\\\"type\\\":\\\"exceed_context_size_error\\\",\\\"n_prompt_tokens\\\":8259,\\\"n_ctx\\\":8192}}\"}",
+  "seconds": 0.011831122916191816
+}

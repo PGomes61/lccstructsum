@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 151,
+  "condition": "nap_fixo",
+  "theta": 0.7,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 60,
+    "edges": 83,
+    "lcc": 15,
+    "components": 29,
+    "isolated": 21,
+    "chi_numerator": 123
+  },
+  "prompt_sha256": "4771ab52f24cec9c05cf64f7daafe5dd91b17cc9aa336cbb3ce771adbfe9a2c4",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-x74d03gxo6hy59l1kmxlc",
+    "object": "chat.completion",
+    "created": 1796225391,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [2, 9, 10, 14, 18, 29, 59]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3993,
+      "completion_tokens": 26,
+      "total_tokens": 4019,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 3993,
+  "completion_tokens": 26,
+  "total_tokens": 4019,
+  "selected_ids": [
+    2,
+    9,
+    10,
+    14,
+    18,
+    29,
+    59
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    1,
+    8,
+    9,
+    13,
+    17,
+    28,
+    58
+  ],
+  "summary": "although numerous studies regarding endovascular or surgical treatment for ruptured intracranial aneurysms have been reported in the literature , there are only two randomized , prospective studies comparing endovascular coiling and surgical clipping to date ( 4 - 6 ) . the authors concluded that the clinical outcome at 3 and 12 months was comparable after endovascular and surgical treatment of ruptured intracranial aneurysms . isat was a randomized , multicenter trial compared surgical clipping with endovascular coiling in patients with ruptured intracranial aneurysms ( 6 - 8 ) . between 1994 and 2002 , 2143 patients were enrolled in the study from 43 neurosurgical centers , most in the united kingdom and europe . two - hundred - fifty of 1,063 ( 23.5% ) patients allocated to endovascular coiling were dead or dependent at 1 year , compared with 326 of 1,055 ( 30.9% ) patients allocated to surgical clipping : an absolute risk reduction of 7.4% ( 95% ci 3.6% to 11.2% , p = 0.0019 ) . isat concluded that endovascular coiling of ruptured intracranial aneurysms , when a patient is in good clinical grade and the aneurysm anatomy is suitable for endovascular treatment , is more likely than neurosurgical treatment to lead to independent survival at l year . , isat has demonstrated that endovascular coiling of ruptured intracranial aneurysms has benefits over surgical clipping in those patients suitable for either treatment , but this difference decreases over time ( 9 ) . thus , isat study has demonstrated that endovascular coiling of ruptured intracranial aneurysms has benefits over surgical clipping in those patients suitable for either treatment , but this difference decreases over time . because rct comparing conservative management with surgical clipping and with endovascular coiling have not been performed to date for unruptured intracranial aneurysms ,",
+  "seconds": 4.240048589883372
+}

@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 189,
+  "condition": "nap_depois",
+  "theta": 0.609,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 82,
+    "edges": 146,
+    "lcc": 51,
+    "components": 19,
+    "isolated": 15,
+    "chi_numerator": 167
+  },
+  "prompt_sha256": "19b1b078bc7ccb79fa55200f0311af875787c12bbf4a082d78dd404cf9056673",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-jl6w31cgldojy1p0du9hi",
+    "object": "chat.completion",
+    "created": 1796225437,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 10, 37, 45, 51, 59, 74]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4519,
+      "completion_tokens": 26,
+      "total_tokens": 4545,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 4519,
+  "completion_tokens": 26,
+  "total_tokens": 4545,
+  "selected_ids": [
+    1,
+    10,
+    37,
+    45,
+    51,
+    59,
+    74
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    9,
+    36,
+    44,
+    50,
+    58,
+    73
+  ],
+  "summary": "multiple sequence alignments ( msas ) are an essential first step for a number of computational approaches such as protein secondary structure / function prediction , phylogeny inference , and many other common tasks in sequence analysis.15 several software tools for generating multiple sequence alignments are available,6 but none of them is suitable for all types of data sets.7 consequently , in order to generate a true alignment , a need rises for inspection and adjusting alignments by hand , which is a very laborious job.5 furthermore , handling hundreds of thousands of alignments is another problem in the domain of bioinformatics . this article describes ivistmsa , which is a software package of seven graphical tools for multiple sequence alignments . msapad allows the user to save the alignment , find a single residue or sequence name , add the sequence at the start or end of an alignment , add a sequence before or after a selected sequence , and move a sequence up or down ( fig . results showed that the msa comparator can display conserved and nonconserved regions of two alignments comprising more than 8,000 sequences with a sequence length of 2,696 base pairs in less than 12 seconds . we converted successfully an alignment of msf format comprising 102,102 sequences into fasta format in less than 1 second . results showed that msapad loaded more than 50,000 sequences with a sequence length of 2,696 base pairs , whereas other alignment editors written in java programming language could load less than 12,000 sequences only . comparison indicates that msapad , msa comparator , fasta generator , and msa i d calculator are more efficient than other similar tools available in the market for multiple sequence alignments .",
+  "seconds": 4.310177573002875
+}

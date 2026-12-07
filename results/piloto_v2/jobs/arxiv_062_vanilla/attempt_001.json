@@ -1,0 +1,65 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 62,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "39b3b68da148158614fda865a7efb05834501bc9d023ae2bfab2b93c59d70fbe",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-zllkjr24o8zgtu22weafs",
+    "object": "chat.completion",
+    "created": 1796224659,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 7, 11, 15, 99]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 5215,
+      "completion_tokens": 26,
+      "total_tokens": 5241,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 5215,
+  "completion_tokens": 26,
+  "total_tokens": 5241,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    7,
+    11,
+    15,
+    99
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    6,
+    10,
+    14,
+    98
+  ],
+  "summary": "the pre - neutron - emission mass distribution is one of the most important characteristics of the nuclear fission process . in nuclear energy applications , the composition of fission products must be known because they are accumulated during the operation of a nuclear reactor and influence physical and chemical properties of nuclear fuel . it is necessary to accurately describe and predict fission yields at different energies for a successful nuclear fission model . due to the complex of fission process however , the data on fission fragment mass yields are scarce at neutron energies above 10 mev , especially for reaction @xmath0th(n , f ) . compared with low - energy fission , neutron - induced fission at intermediate energies is more complicated due to the pre - equilibrium particle emission and neutron evaporation . , we attempt to describe quantitatively both the double - humped and triple - humped pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) up to 60 mev with an empirical fission potential . both the double - humped and triple - humped shape of the measured pre - neutron - emission mass distributions are reasonably well reproduced from low to intermediate incident energies .",
+  "seconds": 4.813054173020646
+}

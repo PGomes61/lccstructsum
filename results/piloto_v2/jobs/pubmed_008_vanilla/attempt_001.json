@@ -1,0 +1,65 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 8,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "369c1712fece18adb68c922ff3055ba2b494ff2caa6e84e8faa6253dafbbc227",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-wmqwk5yk5y0h4ggaw79ibf",
+    "object": "chat.completion",
+    "created": 1796225225,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [2, 6, 17, 48, 49, 50, 96]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4079,
+      "completion_tokens": 26,
+      "total_tokens": 4105,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 4079,
+  "completion_tokens": 26,
+  "total_tokens": 4105,
+  "selected_ids": [
+    2,
+    6,
+    17,
+    48,
+    49,
+    50,
+    96
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    1,
+    5,
+    16,
+    47,
+    48,
+    49,
+    95
+  ],
+  "summary": "snp rs35936514 in the lhpp gene has been reported to be significantly associated with mdd at a genome - wide level . a recent study has extended the findings of previous literature by supporting the role of lhpp in risk for mdd . , the association of lhpp rs35936514 with the resting - state brain activity was measured using alff . a significant main diagnosis group effect was observed ( f = 56.39 , p < 0.001 , corrected ) . mdd patients showed significantly increased alff in the left middle temporal gyrus and left occipital cortex compared with individuals in hc group ( figure 1 ) . there was also a significant main effect of genotype ( f = 31.80 , p < 0.001 , corrected ) . in conclusion , the present study demonstrated for the first time that lhpp rs35936514 ct / tt genotype may affect regional brain activity in mdd patients .",
+  "seconds": 4.244456205051392
+}

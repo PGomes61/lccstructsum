@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 23,
+  "condition": "nap_chi",
+  "theta": 0.582,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 169,
+    "edges": 441,
+    "lcc": 56,
+    "components": 44,
+    "isolated": 33,
+    "chi_numerator": 1921
+  },
+  "prompt_sha256": "f152009521bd0e8de316f352c4743899247806619424d1bbf9de373d0519c446",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-d558s4gab0ixzst3um3y9m",
+    "object": "chat.completion",
+    "created": 1796225329,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 6, 15, 63, 97]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 17568,
+      "completion_tokens": 26,
+      "total_tokens": 17594,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 17568,
+  "completion_tokens": 26,
+  "total_tokens": 17594,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    6,
+    15,
+    63,
+    97
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    5,
+    14,
+    62,
+    96
+  ],
+  "summary": "at indiana universitypurdue university indianapolis ( iupui ) , we have developed a concept called  distributed drug discovery  ( d ) . herein is reported the first example of a key component of d : the distributed rehearsal of reagents and their subsequent use in real and virtual catalog production . the premise of d is that the availability of simple , inexpensive equipment and procedures for each of the core scientific drug discovery disciplines ( computational chemistry , synthetic chemistry , and biochemical screening ) will enable large drug discovery problems to be broken down into manageable smaller units to be solved at multiple sites throughout the developing and developed world . combinatorial virtual catalogs , realistically accessible by globally distributed synthesis , are key to the implementation of d. in classical combinatorial chemistry , reagent rehearsal increases the likelihood that any individual member of an enumerated virtual library can be synthesized from each unique combination of rehearsed reagents . , we wished to show the likelihood that undergraduate or graduate students would be able to make any given member of a resulting virtual d catalog , further demonstrating the potential of distributed drug discovery . single value , other value was 0% . in summary , these first reagent rehearsal laboratories document a key requirement of the distributed drug discovery concept : the global ability of students to evaluate reagents and reproducibly make new potential drug leads , using simple , inexpensive equipment and procedures . these reagents are now acceptable as input in the enumeration of the d accessible virtual catalogs to be described in part ii . virtual d catalogs based on rehearsed or well - precedented reagents and inexpensive global procedures are essential to the goals of distributed drug discovery .",
+  "seconds": 17.272021905053407
+}

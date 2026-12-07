@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 139,
+  "condition": "nap_depois",
+  "theta": 0.58,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 37,
+    "edges": 26,
+    "lcc": 13,
+    "components": 17,
+    "isolated": 14,
+    "chi_numerator": 82
+  },
+  "prompt_sha256": "bf1b4d29aeeecea14134efc0e55140dbbac0444e8eb885c7a31a5f8216f3403d",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-bn33gpkgg3fygtgjvbe5op",
+    "object": "chat.completion",
+    "created": 1796225382,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 6, 13, 18, 24]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2223,
+      "completion_tokens": 26,
+      "total_tokens": 2249,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 2223,
+  "completion_tokens": 26,
+  "total_tokens": 2249,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    6,
+    13,
+    18,
+    24
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    5,
+    12,
+    17,
+    23
+  ],
+  "summary": "takayasu arteritis ( ta ) is a chronic inflammatory arteritis affecting the aorta and its main branches . the disease has a world - wide distribution , but has a high prevalence in japan . although there are no population based studies from india , reports have shown than the prevalence may be as high as in japan . the present case report is about a 2-year - old female patient who was brought to the hospital with a history of incidentally detected hypertension of 2 months duration . computed tomography aortogram showed critical stenosis of the left renal artery , at a length of 8 mm from the origin , a short segment stenosis of the right renal artery at its origin , a tight focal stenosis at the origin of the celiac artery with post - stenotic dilatation , mild stenosis at the origin of the superior mesenteric artery and narrowing of the abdominal aorta at the level of renal arteries ; there was no para - aortic lymphadenopathy [ figure 1 ] . ta , also known as  pulseless disease  ,  occlusive thromboaortopathy  and  martorell syndrome  , was first systematically described by a japanese ophthalmologist mikito takayasu . a study that compared the clinical manifestations of ta in india and japan reported that there was a significant variation in the manifestations of the disease in the two countries .",
+  "seconds": 2.744175835046917
+}

@@ -1,0 +1,76 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 188,
+  "condition": "nap_fixo",
+  "theta": 0.6,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 157,
+    "edges": 298,
+    "lcc": 107,
+    "components": 42,
+    "isolated": 35,
+    "chi_numerator": 76
+  },
+  "prompt_sha256": "5c425e0ebcdb143fe06d6d51645162488f2d1056cf5206bbeebb114981bbc6ff",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-nsbwwoalekqljbpgtgye3j",
+    "object": "chat.completion",
+    "created": 1796225157,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [6, 7, 13, 37, 82, 93, 108, 112, 148]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9192,
+      "completion_tokens": 32,
+      "total_tokens": 9224,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9192,
+  "completion_tokens": 32,
+  "total_tokens": 9224,
+  "selected_ids": [
+    6,
+    7,
+    13,
+    37,
+    82,
+    93,
+    108,
+    112,
+    148
+  ],
+  "n_selected": 9,
+  "original_node_ids": [
+    5,
+    6,
+    12,
+    36,
+    81,
+    92,
+    107,
+    111,
+    147
+  ],
+  "summary": "the aim of this work is to perform an extensive numerical study of the first - order ipt characteristic of a model for the @xmath1 reaction early proposed by yaldran and khan ( yk ) @xcite . ipt s in reactive systems take place between an active regime with sustained outcome of the reaction product from the catalytic surface and an absorbing ( or poisoned ) state where the catalyst becomes fully covered by one or more types of reactants . since the systems can not escape from the absorbing state the transitions are irreversible @xcite . , the aim of this work is to characterize the first order ipt of the yk model @xcite for the @xmath0 reactions by means of monte carlo simulations with particular emphasis on the occurrence of hysteretic effects and by performing useful comparisons with our previous study of the zgb model @xcite . more interesting , an abrupt first - order ipt is also observed close to @xmath37 ( figure 1(a ) and ( b ) ) , in agreement with previous simulations ( references @xcite ) . the evaluation of a cc loop for @xmath70 requires huge cpu resources , so we have restricted ourselves to the case @xmath71 mcs and @xmath72 mcs , since considerably larger values of @xmath40 became prohibitive . in this case ( figure 5 ) hysteretic effects are quite evident and also , the growing and decreasing branches of the loops are almost vertical . however , the vertical region at the center of the loop , previously observed using smaller lattices , is no longer found . since the coverage with @xmath2 is the same ( @xmath75 ) in both figures 6(c ) and 6(d ) , the presence of hysteretic effects has to be related to the curvature of the interface of the @xmath2 cluster . the observed behavior allows us to identify @xmath99 as the coexistence point @xmath100 in excellent agreement with the value @xmath101 reported by brosilow and ziff ( @xcite ) . it is expected that the difference observed between the models may be due to the different behavior of the interface of the massive @xmath2 cluster . in summary , after an extensive monte carlo simulation study of the first - order irreversible phase transition of the yk model for the catalized @xmath1 reaction we concluded that : i ) hysteretic effects are found around the coexistence using the constant - coverage ensemble .",
+  "seconds": 9.140736343106255
+}

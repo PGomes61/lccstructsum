@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 57,
+  "condition": "nap_fixo",
+  "theta": 0.6,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 158,
+    "edges": 423,
+    "lcc": 97,
+    "components": 57,
+    "isolated": 54,
+    "chi_numerator": 83
+  },
+  "prompt_sha256": "3a384ea3068eaab20154e0ada7d368c71a3fcd1d4dcb06a77eb589790388ce2c",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-huuv5jvrdgiotvck23gc9",
+    "object": "chat.completion",
+    "created": 1796225045,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 5, 6, 7, 15, 19]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 14159,
+      "completion_tokens": 26,
+      "total_tokens": 14185,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 14159,
+  "completion_tokens": 26,
+  "total_tokens": 14185,
+  "selected_ids": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    15,
+    19
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    14,
+    18
+  ],
+  "summary": "since shapley s pioneering work @xcite , globular clusters ( gcs ) have played a key - role in our understanding of the universe and of the manner in which our galaxy formed : in the milky way they are the oldest stellar systems found , with ages in the range @xmath3 to @xmath4 gyr , so to represent tracers of the early formation history of the galaxy . + they are the best systems to study stellar dynamics , having relaxation times smaller than their age , so that , at least in the core , stars are expected to have lost memory of their initial conditions @xcite . in the early 1980s a number of approximated numerical studies of spherical self - gravitating systems @xcite showed that the central density tends to increase dramatically over the time , so that ultimately a central power - law cusp is produced in the central region , even if these systems have an early evolutionary phase that resembles the king sequence of cluster models @xcite . internal processes are not the only responsible of dynamical evolution in these systems : perturbations due to an external field ( in particular , shocks due to the passage through the galactic disk and to the interaction with the bulge ) can accelerate significantly the evolution of a globular cluster . indeed , it is commonly accepted that the present globular cluster population represents the survivor of an initially more numerous one , depauperated by many disruptive processes @xcite . + there is observational evidence that the globular cluster system ( gcs ) radial profile is less peaked than that of halo stars in our galaxy , m31 @xcite , m87 and m49 @xcite , as well as in three galaxies of the fornax cluster @xcite and of 11 elliptical galaxies @xcite . this fact leads to the hypothesis @xcite that the two systems ( halo and gcs ) originally had the same profile and that , afterwards , the gcs evolved mainly due to two complementary effects : tidal interaction with the galactic field ( which causes less concentrated clusters to disintegrate more rapidly ) and dynamical friction ( which induces massive globular clusters to decay in the central galactic region in less than @xmath5 years , see @xcite ) . actually , the simulations of @xcite show the presence of small clumps ( containing about @xmath7 of the total number of stars of the cluster ) in the tidal tails . + in the next sections we show the results for globular clusters on loop orbits in an inner region of a triaxial galaxy . in particular , in sect.[numericalmethods ] , an overview of the numerical methods adopted to perform the simulation are discussed ; in sect.[cluster ] the galaxy and cluster model adopted are presented ; in sect.[results1 ] and sect.[results2 ] we deal with the main results of our work , especially that concerning the formation of tidal tails around the cluster and their orientation respect to the cluster orbit ( sect.[tidal ] ) , the radial density profiles of the cluster , as they evolve with time , and the presence of clumpy regions in the tails ( sect.[density ] ) , the velocity dispersion of stars in the cluster ( sect.[vel ] ) , the estimate of the mass loss rate ( sect.[loss ] ) and the evolution of the global mass functions ( sect.[massf ] ) ; in the last section all the findings are summarized and discussed .",
+  "seconds": 13.560849645873532
+}

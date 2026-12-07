@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 6,
+  "condition": "nap_chi",
+  "theta": 0.593,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 141,
+    "edges": 167,
+    "lcc": 56,
+    "components": 61,
+    "isolated": 52,
+    "chi_numerator": 245
+  },
+  "prompt_sha256": "8008bd6307d1039b33eafd9f617097d68fb78578f1731355be7f2da8c18617a2",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-yivvfdmtw9b373hljb1lm",
+    "object": "chat.completion",
+    "created": 1796224575,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [6, 7, 16, 26, 28, 82, 97]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7699,
+      "completion_tokens": 26,
+      "total_tokens": 7725,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 7699,
+  "completion_tokens": 26,
+  "total_tokens": 7725,
+  "selected_ids": [
+    6,
+    7,
+    16,
+    26,
+    28,
+    82,
+    97
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    5,
+    6,
+    15,
+    25,
+    27,
+    81,
+    96
+  ],
+  "summary": "the newly - discovered ultra - faint dwarf ( ufd ) galaxies appear to be an extension of the classical dwarf spheroidals ( dsphs ) to lower luminosities ( @xmath1  mag ) . ufd luminosities are comparable to those of globular clusters , but one distinction in the former is the presence of dark matter . the inferred dark - matter densities of dwarf galaxies suggest a high - redshift collapse for both classical dsphs and ufds ( @xmath4 ; strigari et al . + ursa major i & 10:35:04&+51:56:51 & 20.11@xmath110.04 & 0.04@xmath110.02 & @xmath16&@xmath17 & 0.7 & 9 & 4,215 & 3,725 & 28.4 & 28.4 +    as one way of solving the missing satellite problem , galaxy formation simulations assume that ufds formed the bulk of their stars prior to the epoch of reionization ( e.g. , tumlinson 2010 ; muoz et al . mechanisms that could drive an early termination of star formation include reionization , gas depletion , and supernova feedback . using the _ hubble space telescope ( hst ) _ , we are undertaking a deep imaging survey of ufds that reaches the old main sequence ( ms ) in each galaxy , yielding high - precision color - magnitude diagrams ( cmds ) that provide sensitive probes of their star formation histories . however , we know the ufd metallicities extend below [ fe / h ]  =  @xmath34 , so these stars are consistent in age with m92 , as we show below .      because the ufds are among the most metal - poor populations in the local universe , we can not rely solely upon empirical stellar population templates ( e.g. , globular clusters ) to analyze them . we stress that these absolute ages depend critically upon the assumed distance moduli and oxygen abundances .    in figure  1 , we show the expected location of stars in the acs cmds for ages within a gyr of the m92 age ( i.e. , 12.714.7 gyr ) at two different metallicities : that of m92 ( i.e. , [ fe / h]@xmath36 ; blue curve ) and the low extreme of the metallicity distribution in these ufds ( [ fe / h]@xmath37 ; green curve )",
+  "seconds": 5.377639851998538
+}

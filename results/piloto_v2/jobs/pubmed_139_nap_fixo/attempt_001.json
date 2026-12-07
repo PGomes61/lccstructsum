@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 139,
+  "condition": "nap_fixo",
+  "theta": 0.7,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 37,
+    "edges": 9,
+    "lcc": 5,
+    "components": 28,
+    "isolated": 23,
+    "chi_numerator": 44
+  },
+  "prompt_sha256": "6ab8b7cfc4ca7e1d0f7a7c539b3fbcda28aa48c0105157354fce196fecb160a4",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-kte56q6tzq51vc02i040j",
+    "object": "chat.completion",
+    "created": 1796225377,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 4, 6, 13, 15]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2130,
+      "completion_tokens": 26,
+      "total_tokens": 2156,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 2130,
+  "completion_tokens": 26,
+  "total_tokens": 2156,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    13,
+    15
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    12,
+    14
+  ],
+  "summary": "takayasu arteritis ( ta ) is a chronic inflammatory arteritis affecting the aorta and its main branches . the disease has a world - wide distribution , but has a high prevalence in japan . although there are no population based studies from india , reports have shown than the prevalence may be as high as in japan . most of the patients diagnosed to have this condition are women in their second and third decades of life . the present case report is about a 2-year - old female patient who was brought to the hospital with a history of incidentally detected hypertension of 2 months duration . computed tomography aortogram showed critical stenosis of the left renal artery , at a length of 8 mm from the origin , a short segment stenosis of the right renal artery at its origin , a tight focal stenosis at the origin of the celiac artery with post - stenotic dilatation , mild stenosis at the origin of the superior mesenteric artery and narrowing of the abdominal aorta at the level of renal arteries ; there was no para - aortic lymphadenopathy [ figure 1 ] . a diagnosis of ta was made according to the european league against rheumatism / pediatric rheumatology international trials organization / pediatric rheumatology european society ( eular / printo / pres ) criteria - 2008 .",
+  "seconds": 2.6425418029539287
+}

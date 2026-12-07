@@ -1,0 +1,71 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 28,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "0e23c6ff1f4a7882d057e81720e9aecf44bf07b8858caab71ad12d0b7086fa17",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-29p9lvvkx6kceiqp0rb5ju",
+    "object": "chat.completion",
+    "created": 1796224892,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [4, 6, 11, 15, 108, 110, 148, 153, 165, 184]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12359,
+      "completion_tokens": 35,
+      "total_tokens": 12394,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 12359,
+  "completion_tokens": 35,
+  "total_tokens": 12394,
+  "selected_ids": [
+    4,
+    6,
+    11,
+    15,
+    108,
+    110,
+    148,
+    153,
+    165,
+    184
+  ],
+  "n_selected": 10,
+  "original_node_ids": [
+    3,
+    5,
+    10,
+    14,
+    107,
+    109,
+    147,
+    152,
+    164,
+    183
+  ],
+  "summary": "however , it has been recognized for a long time that these instruments can detect a supernova ( sn ) neutrino burst because the cherenkov glow of the ice can be identified as time - correlated noise among all phototubes  @xcite . the physics potential of a possible sn observation is essentially limited to its detection , notably in the context of the supernova early warning system ( snews ) that would alert the astronomical community several hours before the optical explosion  @xcite . for the future icecube with 4800 optical modules once icecube has been built it may well operate for several decades , backing up the low - energy experiments . besides the detection and associated early warning one could measure important details of the neutrino light - curve , for example the existence and duration of the initial sn accretion phase , the overall duration of the cooling phase , and so forth . such an observation would provide a plethora of astrophysically valuable information it is well known that observing sn neutrinos with two or more detectors with different earth - crossing lengths is extremely useful , but icecube s potential has not been explored in this context . with all the low - energy observatories being in the northern hemisphere , icecube s location in antarctica is uniquely complementary for this purpose . when a galactic sn occurs , icecube is a powerful stand - alone neutrino detector , providing us with a plethora of information that is of fundamental astrophysical and particle - physics interest . neutrino oscillations are now firmly established by measurements of solar and atmospheric neutrinos and the kamland and k2k long - baseline experiments  . however , the signal modification will vary with time during the sn burst . during this time dependence may allow one to detect the earth effect without a precise absolute detector calibration .    in order to illustrate the time dependence of the earth effect we show in fig . one candidate is super - kamiokande , a water cherenkov detector that would measure around @xmath149 events from a galactic sn at a distance of 10  kpc . for assumptions about the flavor - dependent sn neutrino fluxes and spectra that agree with state - of - the - art studies , the earth matter effect on neutrino oscillations shows up in the icecube signal of a future galactic sn on the level of a few percent .",
+  "seconds": 12.476523095974699
+}

@@ -1,0 +1,53 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 6,
+  "condition": "nap_chi",
+  "theta": 0.593,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 141,
+    "edges": 167,
+    "lcc": 56,
+    "components": 61,
+    "isolated": 52,
+    "chi_numerator": 245
+  },
+  "prompt_sha256": "1c1633f424b9e1e23de855a2a4dc07395db2bd862694eda2085b97188a81b92c",
+  "status": "error",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-dxfy54v1m6gtrex02k125",
+    "object": "chat.completion",
+    "created": 1796224101,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Based on the provided text and context, I have selected the following key sentences:\n\n{ \n\"selected_sentences\": [\n6, 7, 16, 26, 28, 82, 97\n]\n}\n\nThese sentences capture the main points of the document, including:\n\n* The discovery of ultra-faint dwarf (UFD) galaxies and their characteristics.\n* The presence of dark matter in UFD galaxies.\n* The star formation histories of UFD galaxies and their implications for galaxy evolution",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7680,
+      "completion_tokens": 100,
+      "total_tokens": 7780,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "length",
+  "prompt_tokens": 7680,
+  "completion_tokens": 100,
+  "total_tokens": 7780,
+  "error": "Incomplete or unsupported finish_reason: length",
+  "seconds": 7.958168981131166
+}

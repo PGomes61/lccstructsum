@@ -1,0 +1,6 @@
+dataset,doc_id,condition,theta,model,status,selected_ids,n_selected,original_node_ids,summary,prompt_tokens,completion_tokens,total_tokens,seconds,finish_reason,error,prompt_sha256
+arxiv,6,nap_antes,0.589,meta-llama-3.1-70b-instruct,error,,,,,7732,100,7832,9.607883635908365,length,Incomplete or unsupported finish_reason: length,7d939c97f941726409ccde5f62424ba142ca778582a7cf7d3e55c66e0c36d056
+arxiv,6,nap_chi,0.593,meta-llama-3.1-70b-instruct,error,,,,,7680,100,7780,7.958168981131166,length,Incomplete or unsupported finish_reason: length,1c1633f424b9e1e23de855a2a4dc07395db2bd862694eda2085b97188a81b92c
+arxiv,6,nap_depois,0.59,meta-llama-3.1-70b-instruct,error,,,,,7697,100,7797,8.082891325931996,length,Incomplete or unsupported finish_reason: length,5b811880475c70f4612dbcfea95de7533eb9848ad8a2ab9ed06f16e127146569
+arxiv,6,nap_fixo,0.6,meta-llama-3.1-70b-instruct,error,,,,,7608,100,7708,9.379533365136012,length,Incomplete or unsupported finish_reason: length,04c9ebf924e779ecb4ab237fbd15e46635a173405fefbfec2903b76e89198ff1
+arxiv,6,vanilla,,meta-llama-3.1-70b-instruct,error,,,,,6178,100,6278,7.9039121840614825,length,Incomplete or unsupported finish_reason: length,8fbd174503156c5393aa411ef022744881ab3c4e71cd47350dcb33f079d7517d

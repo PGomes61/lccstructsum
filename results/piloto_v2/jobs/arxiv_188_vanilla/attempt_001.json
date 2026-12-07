@@ -1,0 +1,65 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 188,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "ca1db21b46555883426a92062f5361a14706139bc4a6bc3869a34c922a751e20",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-rnh6m56acpqbig3y5jvyk8",
+    "object": "chat.completion",
+    "created": 1796224692,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [2, 6, 7, 9, 13, 33, 148]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 6873,
+      "completion_tokens": 26,
+      "total_tokens": 6899,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 6873,
+  "completion_tokens": 26,
+  "total_tokens": 6899,
+  "selected_ids": [
+    2,
+    6,
+    7,
+    9,
+    13,
+    33,
+    148
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    1,
+    5,
+    6,
+    8,
+    12,
+    32,
+    147
+  ],
+  "summary": "in fact , the understanding of the behavior of atoms and molecules absorbed on different surfaces is essential for many branches of science ( chemistry , physics , biology , etc ) . within this wide context , the aim of this work is to perform an extensive numerical study of the first - order ipt characteristic of a model for the @xmath1 reaction early proposed by yaldran and khan ( yk ) @xcite . ipt s in reactive systems take place between an active regime with sustained outcome of the reaction product from the catalytic surface and an absorbing ( or poisoned ) state where the catalyst becomes fully covered by one or more types of reactants . since the systems can not escape from the absorbing state the transitions are irreversible @xcite . particularly interesting are first - order ipt s that can be characterized by an abrupt change in the density of reactants and in the rate of production due to a tiny change in the ( external ) control parameter , which is usually the pressure . , the aim of this work is to characterize the first order ipt of the yk model @xcite for the @xmath0 reactions by means of monte carlo simulations with particular emphasis on the occurrence of hysteretic effects and by performing useful comparisons with our previous study of the zgb model @xcite . the phase diagram of the yk model is similar to that of the zgb model @xcite , in the sense that both second- and first- order ipt s are observed . in summary , after an extensive monte carlo simulation study of the first - order irreversible phase transition of the yk model for the catalized @xmath1 reaction we concluded that : i ) hysteretic effects are found around the coexistence using the constant - coverage ensemble .",
+  "seconds": 6.247257432900369
+}

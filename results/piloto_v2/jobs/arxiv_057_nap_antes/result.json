@@ -1,0 +1,74 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 57,
+  "condition": "nap_antes",
+  "theta": 0.7,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 158,
+    "edges": 67,
+    "lcc": 40,
+    "components": 102,
+    "isolated": 91,
+    "chi_numerator": 178
+  },
+  "prompt_sha256": "82847f7ad3bd2e42d962782028b941708d8d87860b6307158a06d89e705e2958",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-8wd59wqytrbnk6h1fvfpe9",
+    "object": "chat.completion",
+    "created": 1796225059,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [6, 7, 18, 44, 58, 65, 79, 93]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 12060,
+      "completion_tokens": 29,
+      "total_tokens": 12089,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 12060,
+  "completion_tokens": 29,
+  "total_tokens": 12089,
+  "selected_ids": [
+    6,
+    7,
+    18,
+    44,
+    58,
+    65,
+    79,
+    93
+  ],
+  "n_selected": 8,
+  "original_node_ids": [
+    5,
+    6,
+    17,
+    43,
+    57,
+    64,
+    78,
+    92
+  ],
+  "summary": "+ there is observational evidence that the globular cluster system ( gcs ) radial profile is less peaked than that of halo stars in our galaxy , m31 @xcite , m87 and m49 @xcite , as well as in three galaxies of the fornax cluster @xcite and of 11 elliptical galaxies @xcite . this fact leads to the hypothesis @xcite that the two systems ( halo and gcs ) originally had the same profile and that , afterwards , the gcs evolved mainly due to two complementary effects : tidal interaction with the galactic field ( which causes less concentrated clusters to disintegrate more rapidly ) and dynamical friction ( which induces massive globular clusters to decay in the central galactic region in less than @xmath5 years , see @xcite ) . better the mechanism of interaction of gcs with the external field , in particular with the bulge , and to investigate on the presence of clumps in tidal tails , we performed numerical simulations of globular clusters in orbit in a triaxial galaxy , aiming also at clarifying the morphological connection between the clusters tidal tails and their orbits . in the following , we present the main findings of our work concerning with tidal tails structure and evolution . when we refer to the center - of - density of the cluster , we mean a mass density - weighted center as defined by @xcite .      in all the simulations performed , the cluster starts moving around the galaxy center in a clockwise direction ( seen from the positive x axis ) . +      in order to describe the tidal debris and to compare our findings with observations @xcite , we studied the radial profile of the volume and surface densities ( azimutally averaged ) as a function of the distance from the cluster center . obviously , this description does not take into account the fact that stars lost from the cluster are not placed in a spherically symmetric structure , but it has the advantage to provide a global study of both the cluster and the tails that can be easily compared with observational data . in fig.[voldens ] and [ voldenstutte ] , the volume density of the system is shown at different epochs , for the various orbits . once the tails have completely developed , outside the _ s_-shape distribution , density clumps appears . if completely detectable , clumps can contain about @xmath0 each ( i.e. about @xmath1 of the cluster mass at that epoch ) , as in the case of the cluster moving on the quasi - circular orbit after @xmath86 . + three hypotheses have been raised to justify these findings : 1 ) tidal heating , as suggested by drukier for m15 @xcite ; 2 ) the presence of a dark matter halo surrounding the clusters @xcite ; 3 ) a breakdown of newton s law of gravity in the weak acceleration regime @xcite . + we studied the velocity dispersion profile of our simulated cluster as it would be detected if the system was seen along a line - of - sight perpendicular to the cluster orbital plane . in fig.[vlos ] , + in the case of a cluster moving on orbits with apocenter @xmath94 , the mass loss is dramatic : after about 30 @xmath67 the cluster loses about 75@xmath95 of its mass ; the best fit of the mass evolution as a function of time is given by : + @xmath96 where @xmath97 is expressed in units of the bulge crossing time @xmath98 . in the remaining case ,",
+  "seconds": 11.803491429891437
+}

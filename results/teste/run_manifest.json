@@ -1,0 +1,40 @@
+{
+  "config": {
+    "data_dir": "data/piloto",
+    "output_dir": "results/teste",
+    "base_url": "http://127.0.0.1:1234/v1",
+    "model": "meta-llama-3.1-70b-instruct",
+    "temperature": 0,
+    "top_p": 1.0,
+    "max_tokens": 100,
+    "k": 7,
+    "structured_output": false,
+    "timeout_seconds": 300,
+    "http_retries": 2,
+    "conditions": [
+      "vanilla",
+      "nap_fixo",
+      "nap_antes",
+      "nap_depois",
+      "nap_chi"
+    ],
+    "protocol": "paper_v2_appendix_a"
+  },
+  "data_sha256": {
+    "documents.jsonl": "7e48b149ed80b8cd9ce736b63c74e23da7692411758fd6972c5ec7adb002fad2",
+    "embeddings.npy": "64de340005b9a8fe8ee095ed9a8704a032cb5468d575a4d4eea2d7aae8741221",
+    "manifest.json": "0136315dbb87e872b10901f14fb8bf89775ea13d62cb437dc33b8220814880a7"
+  },
+  "cohort": [
+    [
+      "arxiv",
+      6
+    ]
+  ],
+  "code_sha256": {
+    "main.py": "a09f18a4fe9074f9617f3c3da9001afd040021d61d03fca4aeb1fa435cad4932",
+    "graph_builder.py": "cbfa4d9a6f9983b7227877bc895791591753628a2fbf826f3e0bdd3de3f26ece",
+    "prompt_builder.py": "50e05c2704151e422ebb5e50885b3cc4d4bc781cee2aeebc0291ab804eda7610",
+    "lmstudio_client.py": "27baa115a26d27851eaa56eae2e0736f2e9d22460bbd96ce5bea80f8d8b1f3c0"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 151,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "2773272871670de2c01c115c21d2f29bb4fe2fbe53baf9d24e820460296fdee9",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-8r4t2lhb2rnmdui9qp8avt",
+    "object": "chat.completion",
+    "created": 1796225388,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 6, 7, 10, 14, 18, 29]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 3269,
+      "completion_tokens": 26,
+      "total_tokens": 3295,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 3269,
+  "completion_tokens": 26,
+  "total_tokens": 3295,
+  "selected_ids": [
+    1,
+    6,
+    7,
+    10,
+    14,
+    18,
+    29
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    5,
+    6,
+    9,
+    13,
+    17,
+    28
+  ],
+  "summary": "endovascular occlusion with detachable platinum coils has become an established treatment for managing patients who have ruptured intracranial aneurysms ( 1 - 3 ) . as an immediate postembolization angiographic result , posterior circulation aneurysms showed more complete occlusion with coiling than with surgery ( p = 0.045 ) , whereas anterior circulation ( anterior cerebral artery , anterior communicating aneurysm , and pericallosal artery ) aneurysms showed the better angiographic outcome with surgical clipping than with endovascular coiling ( p = 0.005 ) . the procedure - related mortality rate was 2% in the endovascular group and 4% in the surgical group . isat was a randomized , multicenter trial compared surgical clipping with endovascular coiling in patients with ruptured intracranial aneurysms ( 6 - 8 ) . between 1994 and 2002 , 2143 patients were enrolled in the study from 43 neurosurgical centers , most in the united kingdom and europe . two - hundred - fifty of 1,063 ( 23.5% ) patients allocated to endovascular coiling were dead or dependent at 1 year , compared with 326 of 1,055 ( 30.9% ) patients allocated to surgical clipping : an absolute risk reduction of 7.4% ( 95% ci 3.6% to 11.2% , p = 0.0019 ) . isat concluded that endovascular coiling of ruptured intracranial aneurysms , when a patient is in good clinical grade and the aneurysm anatomy is suitable for endovascular treatment , is more likely than neurosurgical treatment to lead to independent survival at l year . , isat has demonstrated that endovascular coiling of ruptured intracranial aneurysms has benefits over surgical clipping in those patients suitable for either treatment , but this difference decreases over time ( 9 ) .",
+  "seconds": 3.6123648760840297
+}

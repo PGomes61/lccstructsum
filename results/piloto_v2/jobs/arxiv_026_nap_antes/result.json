@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 26,
+  "condition": "nap_antes",
+  "theta": 0.523,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 261,
+    "edges": 1320,
+    "lcc": 219,
+    "components": 36,
+    "isolated": 32,
+    "chi_numerator": 76
+  },
+  "prompt_sha256": "ff944e430e6ecee2499314105216415144f3768605ec01d23c131bbf23ce0992",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-thln33w47cpqg33k6emqw",
+    "object": "chat.completion",
+    "created": 1796224839,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 3, 4, 5, 7, 13]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 18790,
+      "completion_tokens": 26,
+      "total_tokens": 18816,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 18790,
+  "completion_tokens": 26,
+  "total_tokens": 18816,
+  "selected_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    13
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    12
+  ],
+  "summary": "despite the recent experimental progress in the field of polarized deep - inelastic scattering ( dis ) , the presently available data sets of inclusive and semi - inclusive dis are still not sufficient to accurately fix the spin - dependent parton distributions @xmath1 of the nucleons , in particular they hardly constrain the gluon density @xmath2 [ 1 - 3 ] . even less satisfactory is the situation for the @xmath3 , the parton distributions of longitudinally ( more precisely , circularly ) polarized photons , where nothing at all is known experimentally .    in past years , hera has already been very successful in pinning down the proton s unpolarized gluon distribution @xmath4 from observations of scaling violations in increasingly accurate @xmath5 measurements and from several exclusive processes such as jet , large-@xmath6 hadron , and heavy flavour production . moreover , since the bulk of the hera events originates from the photoproduction region ( @xmath7 ) , ` resolved ' processes have been measured , in which the ( quasi - real ) photon interacts not only in a ` direct ' ( ` point - like ' ) way but resolves into its hadronic structure . these hera measurements [ 4 - 13 ] have been precise enough to improve not only our knowledge about the parton content of the unpolarized proton , but even about that of the photon , @xmath8 .    given the success of such unpolarized photoproduction experiments at hera , it seems to be quite natural to closely examine the same processes also for the situation with longitudinally polarized beams , in order to determine their sensitivity to @xmath2 _ and _ @xmath9 . in preceding studies here we reanalyze in detail the whole range of conceivable photoproduction processes , covering this time also single - inclusive charged hadron , prompt photon , and drell - yan dimuon production . other determinations of the @xmath11 , for instance , via a measurement of the photon s spin - dependent structure function @xmath12 in polarized @xmath13 collisions , are not planned in the near future and in case of future lepton - nucleon fixed - target photoproduction experiments such as compass @xcite , the resolved component is too small to be extracted experimentally @xcite .",
+  "seconds": 17.67304390715435
+}

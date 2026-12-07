@@ -1,0 +1,65 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 173,
+  "condition": "vanilla",
+  "theta": null,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": null,
+  "prompt_sha256": "2ffb1040eb0405e0daa1b1712d2a40ebc39aac607ae85b9570af1d06dcdd4a4f",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-fiizxlhjhwvgdx1g0w0i8m",
+    "object": "chat.completion",
+    "created": 1796225406,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 2, 7, 8, 9, 62, 72]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2962,
+      "completion_tokens": 26,
+      "total_tokens": 2988,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 2962,
+  "completion_tokens": 26,
+  "total_tokens": 2988,
+  "selected_ids": [
+    1,
+    2,
+    7,
+    8,
+    9,
+    62,
+    72
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    61,
+    71
+  ],
+  "summary": "huntington 's disease ( hd ) is an autosomal dominant , progressive neurodegenerative disorder characterized by chorea , subcortical dementia and psychiatric symptoms . the causal hd gene has been identified as it15 , which has cag repeats in the open reading frame ( orf , in exon 1 ) just following the 5end of the gene . lithium has demonstrated diverse molecular effects reversing well - described pathophysiological changes such as increased oxidative stress , apoptosis , inflammation , environmental stress , glial dysfunction , neurotrophic factor deficiency , excitotoxicity as well as mitochondrial and endoplasmic reticulum disruption . lithium acts by inhibiting a protein- kinase called glycogen synthase kinase 3 ( gsk3 ) that has important actions on the intracellular signal transmission by protein phosphorylation . inhibition of this enzyme appears to have a neuroprotector effect in neurodegenerative diseases such as amyotrophic lateral sclerosis , spinocerebellar ataxia type 1 and huntington 's disease . in addition to the well - documented use of lithium as a mood stabilizing drug , primarily in the treatment of bipolar disorder , recent in vitro and in vivo studies in animal models have increasingly indicated that lithium can be used in the treatment of chronic neurodegenerative diseases like huntington 's disease . in this report , we have described the use of lithium to prevent the progression of the huntington 's disease .",
+  "seconds": 3.4691558179911226
+}

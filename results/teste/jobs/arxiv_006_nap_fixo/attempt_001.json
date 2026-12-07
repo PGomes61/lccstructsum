@@ -1,0 +1,53 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 6,
+  "condition": "nap_fixo",
+  "theta": 0.6,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 141,
+    "edges": 154,
+    "lcc": 52,
+    "components": 67,
+    "isolated": 58,
+    "chi_numerator": 227
+  },
+  "prompt_sha256": "04c9ebf924e779ecb4ab237fbd15e46635a173405fefbfec2903b76e89198ff1",
+  "status": "error",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-t4iht7oy9wc1nk5md6p852",
+    "object": "chat.completion",
+    "created": 1796222955,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"name\": \"select_key_sentences\", \"parameters\": {\"n\": \"7\"}}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7664,
+      "completion_tokens": 18,
+      "total_tokens": 7682,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 7664,
+  "completion_tokens": 18,
+  "total_tokens": 7682,
+  "error": "Wrong JSON keys",
+  "seconds": 6.686283187009394
+}

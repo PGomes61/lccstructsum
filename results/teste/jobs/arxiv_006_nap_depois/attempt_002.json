@@ -1,0 +1,53 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 6,
+  "condition": "nap_depois",
+  "theta": 0.59,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 141,
+    "edges": 170,
+    "lcc": 57,
+    "components": 60,
+    "isolated": 51,
+    "chi_numerator": 244
+  },
+  "prompt_sha256": "5b811880475c70f4612dbcfea95de7533eb9848ad8a2ab9ed06f16e127146569",
+  "status": "error",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-xxs02fh0pzsdajrkxff6hb",
+    "object": "chat.completion",
+    "created": 1796224093,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "Based on the provided text and context, I have selected the following key sentences:\n\n{ \n\"selected_sentences\": [\n6, 7, 16, 26, 28, 82, 97\n]\n}\n\nThese sentences capture the main points of the document, including:\n\n* The discovery of ultra-faint dwarf (UFD) galaxies and their characteristics.\n* The metallicity distribution of UFDs and its implications for their star formation histories.\n* The use of theoretical isochrones",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "length"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 7697,
+      "completion_tokens": 100,
+      "total_tokens": 7797,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "length",
+  "prompt_tokens": 7697,
+  "completion_tokens": 100,
+  "total_tokens": 7797,
+  "error": "Incomplete or unsupported finish_reason: length",
+  "seconds": 8.082891325931996
+}

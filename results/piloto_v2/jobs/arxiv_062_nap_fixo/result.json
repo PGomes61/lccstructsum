@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 62,
+  "condition": "nap_fixo",
+  "theta": 0.6,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 138,
+    "edges": 589,
+    "lcc": 57,
+    "components": 44,
+    "isolated": 29,
+    "chi_numerator": 293
+  },
+  "prompt_sha256": "9341658b9b83e6d7c2eb6530d5d7b61d0590b9ef60e2e3adf44fd7f32c690857",
+  "status": "ok",
+  "attempt": 2,
+  "response": {
+    "id": "chatcmpl-nta1dxt1s5gl2t8fewdpqq",
+    "object": "chat.completion",
+    "created": 1796225091,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [1, 4, 7, 10, 15, 18, 31]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 9217,
+      "completion_tokens": 26,
+      "total_tokens": 9243,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 9217,
+  "completion_tokens": 26,
+  "total_tokens": 9243,
+  "selected_ids": [
+    1,
+    4,
+    7,
+    10,
+    15,
+    18,
+    31
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    0,
+    3,
+    6,
+    9,
+    14,
+    17,
+    30
+  ],
+  "summary": "the pre - neutron - emission mass distribution is one of the most important characteristics of the nuclear fission process . in nuclear energy applications , , it is still difficult to microscopically describe the mass splitting for neutron - induced fission at low and intermediate energies @xcite , though it is believed that the formation of the fission fragment - mass distribution is closely connected with the potential energy surface in deformation space @xcite . however , the data on fission fragment mass yields are scarce at neutron energies above 10 mev , especially for reaction @xmath0th(n , f ) . theoretical calculations for the pre - neutron - emission mass distributions is of great importance for understanding the fission process and for describing the measured yields of the fission products . , we attempt to describe quantitatively both the double - humped and triple - humped pre - neutron - emission mass distributions for reaction @xmath0th(n , f ) up to 60 mev with an empirical fission potential . assuming that a compound nucleus separates into a pair of daughter nuclei in the fission process , so the pre - neutron - emission mass distributions of intermediate energies neutron - induced @xmath0th fission can be approximately described by a simplified fission potential @xmath2 , @xmath3.\\ ] ] where @xmath4 is the normalization constant , and the variable @xmath5 denotes the mass number of the primary fragment . considering the triple - humped mass distributions of intermediate energies neutron - induced @xmath0th fission , we describe the phenomenological fission potential @xmath6 by using five harmonic - oscillator functions ( see fig . f ) at low incident energies ( @xmath25 mev ) , the pre - neutron - emission mass distributions show a double - damped shape , and the fission potential eq .",
+  "seconds": 9.093659266130999
+}

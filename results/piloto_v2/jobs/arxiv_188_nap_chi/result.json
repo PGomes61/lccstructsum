@@ -1,0 +1,72 @@
+{
+  "dataset": "arxiv",
+  "doc_id": 188,
+  "condition": "nap_chi",
+  "theta": 0.668,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 157,
+    "edges": 119,
+    "lcc": 27,
+    "components": 82,
+    "isolated": 66,
+    "chi_numerator": 910
+  },
+  "prompt_sha256": "91b0e18c6d812f429e355867cb77bae9cf822ae988690fa4d65655929a4176b9",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-lh7cn1682ik4lg7ubm5lw8",
+    "object": "chat.completion",
+    "created": 1796224699,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [6, 7, 13, 33, 38, 87, 103]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 8149,
+      "completion_tokens": 26,
+      "total_tokens": 8175,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 8149,
+  "completion_tokens": 26,
+  "total_tokens": 8175,
+  "selected_ids": [
+    6,
+    7,
+    13,
+    33,
+    38,
+    87,
+    103
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    5,
+    6,
+    12,
+    32,
+    37,
+    86,
+    102
+  ],
+  "summary": "the aim of this work is to perform an extensive numerical study of the first - order ipt characteristic of a model for the @xmath1 reaction early proposed by yaldran and khan ( yk ) @xcite . ipt s in reactive systems take place between an active regime with sustained outcome of the reaction product from the catalytic surface and an absorbing ( or poisoned ) state where the catalyst becomes fully covered by one or more types of reactants . since the systems can not escape from the absorbing state the transitions are irreversible @xcite . , the aim of this work is to characterize the first order ipt of the yk model @xcite for the @xmath0 reactions by means of monte carlo simulations with particular emphasis on the occurrence of hysteretic effects and by performing useful comparisons with our previous study of the zgb model @xcite . the phase diagram of the yk model is similar to that of the zgb model @xcite , in the sense that both second- and first- order ipt s are observed . it should be noticed that a reactive window for the yk model is observed on the hexagonal lattice ( see figure 1 ) while such window is absent on the square lattice @xcite , pointing out the relevance of the coordination number on the reactivity . on increasing the @xmath2 coverage this critical nucleus grows up into a solid and compact @xmath2 cluster surrounded by the ( homogeneous ) active phase , as shown in figure 6(b ) . = 3.0 in    as already discussed the location of all relevant points , namely @xmath81 with @xmath82 and @xmath83 depend on the curvature radius ( @xmath84 ) of interface of the massive @xmath2 cluster .",
+  "seconds": 7.358198915841058
+}

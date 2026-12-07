@@ -1,0 +1,72 @@
+{
+  "dataset": "pubmed",
+  "doc_id": 8,
+  "condition": "nap_chi",
+  "theta": 0.711,
+  "model": "meta-llama-3.1-70b-instruct",
+  "graph": {
+    "n_nodes": 97,
+    "edges": 37,
+    "lcc": 13,
+    "components": 70,
+    "isolated": 62,
+    "chi_numerator": 172
+  },
+  "prompt_sha256": "c85bde4fde960ebc04587759f5fb5a52311f5fd2863afa3af7ae3cea7b569b96",
+  "status": "ok",
+  "attempt": 1,
+  "response": {
+    "id": "chatcmpl-f1cvenkks3q6kpbyp4slew",
+    "object": "chat.completion",
+    "created": 1796225244,
+    "model": "meta-llama-3.1-70b-instruct",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": "{\"selected_sentences\": [2, 6, 7, 15, 49, 55, 96]}",
+          "reasoning_content": "",
+          "tool_calls": []
+        },
+        "logprobs": null,
+        "finish_reason": "stop"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 4679,
+      "completion_tokens": 26,
+      "total_tokens": 4705,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "stats": {},
+    "system_fingerprint": "meta-llama-3.1-70b-instruct"
+  },
+  "finish_reason": "stop",
+  "prompt_tokens": 4679,
+  "completion_tokens": 26,
+  "total_tokens": 4705,
+  "selected_ids": [
+    2,
+    6,
+    7,
+    15,
+    49,
+    55,
+    96
+  ],
+  "n_selected": 7,
+  "original_node_ids": [
+    1,
+    5,
+    6,
+    14,
+    48,
+    54,
+    95
+  ],
+  "summary": "snp rs35936514 in the lhpp gene has been reported to be significantly associated with mdd at a genome - wide level . a recent study has extended the findings of previous literature by supporting the role of lhpp in risk for mdd . a single study has shown the expression of lhppase to be associated with thyroid function , which could be interesting given that thyroid disorder is thought to mediate the functional regulation of mdd patients . a link between thyroid function and depression the effects of the neural system and their association with lhpp variation in the context of mdd are not yet understood . mdd patients showed significantly increased alff in the left middle temporal gyrus and left occipital cortex compared with individuals in hc group ( figure 1 ) . in addition , alff were highest in the brain regions of the bilateral dorsal lateral frontal cortex ( dlpfc ) and left medial prefrontal gyrus ( mpfc ) in mdd rs35936514 t - carriers compared to mdd rs35936514 cc homozygotes and both control genotype groups ( p < 0.001 ) ( figure 3 ) . in conclusion , the present study demonstrated for the first time that lhpp rs35936514 ct / tt genotype may affect regional brain activity in mdd patients .",
+  "seconds": 2.1147424450609833
+}
