@@ -11,6 +11,6 @@
     ]
   ],
   "device": "cpu",
-  "bert_score": null,
+  "bert_score": "roberta-large_L17_no-idf_version=0.3.12(hug_trans=4.33.3)",
   "summac": null
 }
