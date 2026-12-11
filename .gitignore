@@ -16,7 +16,18 @@ venv/
 # Arquivos temporários
 *.log
 *.tmp
+*.zip
 
 # IDE
 .vscode/
 .idea/
+
+# Ambiente virtual da interface
+.venv-ui/
+
+# Resultados experimentais
+/results/
+
+# Prévias da interface
+preview_terminal.txt
+preview_themes.html
