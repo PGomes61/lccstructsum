@@ -76,3 +76,17 @@ Saídas: `summaries.csv` (status, IDs, n_selected, resumo, tokens, tempo), `jobs
 
 ## Preparação de nova amostra
 O piloto já acompanha o pacote. Para ampliar, use `python prepare_data.py --source /caminho/dos/arquivos --output data/nova --per-dataset 200 --seed 42`, com `graphs_.zip`, `indice_embeddings.csv`, `embeddings_minilm.npy` e `scrum6_auditoria_politica_v1/resultados/resultados_400_politica_v1_auditados.csv` disponíveis; aponte `data_dir` para a nova pasta em uma cópia da configuração. Não afirmar que corresponde aos splits do paper sem verificar.
+
+## Política de versionamento e armazenamento
+
+O projeto adota uma separação entre os recursos necessários
+à reprodução dos experimentos e os artefatos produzidos
+durante sua execução.
+
+O código, os datasets, as configurações, os testes e a
+documentação são versionados. Os resultados experimentais,
+inferências, métricas, logs e caches são preservados fora
+do Git, com backups independentes.
+
+Consulte a política completa em
+[Política de Versionamento e Armazenamento](docs/VERSIONING_POLICY.md).
